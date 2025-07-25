@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.lingo"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".QuizActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".QuizActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".PictureActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PictureActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".PictureActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".AlphabetActivity"
+            android:exported="true" />
+        <activity
+            android:name=".AlphabetActivity1"
+            android:exported="true" />
+        <activity
+            android:name=".AlphabetActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".BasicActivity"
+            android:exported="true" />
+        <activity
+            android:name=".BasicActivity1"
+            android:exported="true" />
+        <activity
+            android:name=".BasicActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".SentenceActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence1Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence1Activity2"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence1Activity3"
+            android:exported="true" />
+        <activity
+            android:name=".SentenceActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence2Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence2Activity2"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence2Activity3"
+            android:exported="true" />
+
+        <activity
+            android:name=".SentenceActivity3"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence3Activity"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence3Activity1"
+            android:exported="true" />
+        <activity
+            android:name=".Sentence3Activity2"
+            android:exported="true" /><!-- Entry point of the app -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Login and Registration -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="true" /> <!-- Core Activities -->
+        <activity
+            android:name=".LanguageActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LanguageActivity1"
+            android:exported="true" />
+        <activity
+            android:name=".StoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StoryActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".StoryActivity2"
+            android:exported="false" />
+        <activity
+            android:name=".VideoPlayerActivity"
+            android:exported="true" />
+        <activity
+            android:name=".VideoPlayerActivity1"
+            android:exported="true" />
+        <activity
+            android:name=".VideoPlayerActivity2"
+            android:exported="true" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity1"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity2"
+            android:exported="false" />
+    </application>
+
+</manifest>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#081A1D</color>
+    <color name="white">#E7FAF9</color>
+    <color name="colorPrimary">#3262c4</color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorRed">#C11515</color>
+    <color name="pastelBackground">#E0F7FA</color>
+    <color name="pastelPrimary">#B2EBF2</color>
+    <color name="textPrimary">#00796B</color>
+    <color name="green">#4CAF50</color>
+    <color name="material_dynamic_primary80">#6200EE</color>
+</resources>

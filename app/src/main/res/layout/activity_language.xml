@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="30dp"
+        android:text="Choose a Language"
+        android:textColor="#070707"
+        android:textSize="42sp"
+        android:textStyle="normal|bold|italic" />
+
+    <Button
+        android:id="@+id/englishBtn"
+        android:layout_width="200dp"
+        android:layout_height="59dp"
+        android:layout_marginBottom="20dp"
+        android:text="Hindi to Tamil"
+        android:textAllCaps="false"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/tamilBtn"
+        android:layout_width="200dp"
+        android:layout_height="59dp"
+        android:layout_marginBottom="16dp"
+        android:text="Tamil to Hindi"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/hindiBtn"
+        android:layout_width="200dp"
+        android:layout_height="59dp"
+        android:layout_marginBottom="30dp"
+        android:text="Hindi to Malayalam"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/backBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#232E6A"
+        android:text="Back " />
+
+</LinearLayout>
